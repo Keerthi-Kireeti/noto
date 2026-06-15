@@ -1,0 +1,7 @@
+[tool.pyrefly]
+# Use the correct Python interpreter where packages are installed
+python_interpreter = "C:\\Python314\\python.exe"
+# Exclude virtual/inmemory files and the project directory
+# from Pyrefly type checking to avoid false positives
+# caused by CSS/HTML inside Python string literals.
+ignore = ["__pyrefly_virtual__"]
